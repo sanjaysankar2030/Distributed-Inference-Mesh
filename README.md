@@ -1,4 +1,3 @@
-# Distributed-Inference-Mesh
 # Distributed AI Inference Mesh — Project Reference
 
 A peer-to-peer inference load balancer for a LAN cluster of machines, built by extending schollz/peerdiscovery (UDP multicast peer discovery, MIT licensed).
